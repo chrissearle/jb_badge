@@ -1,6 +1,6 @@
 [versions]
 dependency_analysis = "3.21.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 gradle_versions_filter = "0.1.16"
 graal = "1.1.20"
 guava = "33.7.2-jre"
